@@ -29,7 +29,7 @@ class SdCardScanWindow : public ui::Window {
 public:
     SdCardScanWindow()
     {
-        config.title    = "SD-Card File Scan";
+        config.title    = "Hello World";
         config.kfClosed = _kf_sd_card_scan_close;
         config.kfOpened = _kf_sd_card_scan_open;
     }

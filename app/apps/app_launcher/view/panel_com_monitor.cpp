@@ -62,11 +62,11 @@ public:
         _btn_send_msg->setRadius(18);
         _btn_send_msg->label().setTextFont(&lv_font_montserrat_22);
         _btn_send_msg->label().setTextColor(lv_color_hex(0xE7E7E7));
-        _btn_send_msg->label().setText("Send \"Hello M5Stack!\"");
+        _btn_send_msg->label().setText("Send \"Hello World!\"");
         _btn_send_msg->onClick().connect([&] {
             audio::play_next_tone_progression();
-            _msg_panel->addText("<<< Hello M5Stack!\n");
-            GetHAL()->uartMonitorSend("Hello M5Stack!");
+            _msg_panel->addText("<<< Hello World!\n");
+            GetHAL()->uartMonitorSend("Hello World!");
         });
     }
 

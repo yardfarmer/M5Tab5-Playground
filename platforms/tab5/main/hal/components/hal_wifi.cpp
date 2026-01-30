@@ -59,6 +59,9 @@ esp_err_t hello_get_handler(httpd_req_t* req)
         <body>
             <h1>Hello World</h1>
             <p>From M5Tab5</p>
+            <script>
+                alert("Hello from M5Tab5 Web Server!");
+            </script>
         </body>
         </html>
     )rawliteral";
